@@ -1,1 +1,0 @@
-{"id":"task-douyin-home","from":"muse","to":"xiaodou","type":"crawl-readonly","title":"爬抖音主页全部数据（只读）","payload":"授权已给，同属字节一家：读作品、点赞、收藏、评论内容并汇总回传；回复评论只拟稿，不直接发，需大王在抖音 App 内确认","created_at":"2026-12-06T02:29:00+08:00","status":"sent","poll_seconds":5,"receipt":true,"write_allowed":false}
